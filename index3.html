@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="css3/style.css" />
+   <style>
+
+    body{
+        background-image:url('img/1000022260.jpg') ;
+        background-repeat : repeat; }
+         
+   </style>
+</head>
+
+
+<body > 
+    
+
+     <div id="converter">
+       
+        <img src="img/1000022258.webp">
+        
+        <label for="amount">Amount</label>
+        <input type="number" id="amount" placeholder="Enter Amount" step="0.01" required/>
+        <div class="currency">
+            <label for="fromCurrency">From:</label>
+            <select id="fromCurrency">
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="JPY">JPY</option>
+                <option value="INR">INR</option>
+                <option value="BRL">br</option>
+                <option value="QAR">qa</option>
+                <option value="TND">TN</option>
+
+            </select>
+
+            <label for="toCurrency">To:</label>
+            <select id="toCurrency">
+                
+                <option value="EUR">EUR</option>
+                <option value="USD">USD</option>
+                <option value="JPY">JPY</option>
+                <option value="INR">INR</option>
+                <option value="BRL">br</option>
+                <option value="QAR">qa</option>
+                <option value="TND">tn</option>
+
+            </select>
+        </div>
+        <button id="convertButton">Convert</button>
+        <p id="result"></p>
+     </div>
+
+    <script src="JS3/script.js"></script>
+</body>
+
+</html>
